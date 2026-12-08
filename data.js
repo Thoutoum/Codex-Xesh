@@ -170,7 +170,10 @@ window.MOTS_CLES = {
 
 "MASTER OF THE FORCE X - MAITRE DE LA FORCE": "À la fin de son activation, une unité dotée de CE mot-clé peut redresser jusqu'à X de ses cartes [FORCE] inclinées.", 
  
-"ATARU MASTERY - MAITRISE DE L'ATARU": "Une unité dotée de CE mot-clé peut effectuer jusqu'à deux actions Attaquer au cours de son activation. <br>Lorsqu'elle attaque, elle gagne un [DODGE] une fois que l'attaque est résolue. <br>Lorsqu'elle défend, elle gagne un [AIM] une fois l'attaque résolue.", 
+"ATARU MASTERY - MAITRISE DE L'ATARU": `[ERRATUM] This unit can make up to 2 Attack actions during its Activation. <br>When this unit attacks, after the attack is resolved, it gains 1 [DODGE]. <br>When this unit defends, after the attack is resolved, it gains 1 [AIM].
+    <details class="spoiler-regle">
+    <summary>Voir l'ancienne règle</summary> "Une unité dotée de CE mot-clé peut effectuer jusqu'à deux actions Attaquer au cours de son activation. <br>Lorsqu'elle attaque, elle gagne un [DODGE] une fois que l'attaque est résolue. <br>Lorsqu'elle défend, elle gagne un [AIM] une fois l'attaque résolue." 
+</details>`,
 
 "DJEM SO MASTERY - MAITRISE DU DJEM SO": "Lorsqu'une unité dotée de CE mot-clé défend contre une attaque au corps-à-corps, pendant l'étape « Comparer les résultats », l'unité attaquante subit une blessure si le jet d'attaque contient un ou plusieurs résultats vierges.",
 
