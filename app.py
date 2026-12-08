@@ -35,6 +35,8 @@ def get_xesh_html(texte):
     base = "https://raw.githubusercontent.com/Thoutoum/Codex-Xesh/main/"
     
     icones = {
+        # Symbole ERRATUM
+        "[ERRATUM]": "ERRATUM.webp",
         # Symboles des dés
         "[BLOCK]": "Block.webp",
         "[HIT]": "Hit.webp",
