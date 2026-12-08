@@ -9,7 +9,7 @@ window.MOTS_CLES = {
 
 "AID : AFFILIATION/UNIT TYPE - AIDE : AFFILIATION/TYPE D'UNITE": `[ERRATUM] When this unit, if it is not Suppressed, would gain 1 or more [AIM], [DODGE] or [SURGE], choose another allied unit that has the Affiliation or unit type listed within [RANGE 2] and in LOS of this unit. <br>The chosen unit may gain 1 of those tokens instead. <br>If the chosen unit does, this unit gains 1 [SUPPRESSION], if able.
     <details class="spoiler-regle">
-    <summary>Voir l'ancienne règle</summary>"Chaque fois qu'une unité dotée de CE mot-clé est censée gagner un [AIM], [DODGE] ou [SURGE], une autre unité alliée de l'affiliation ou du type spécifié à [RANGE 2] et en LdV peut gagner ce pion à la place. <br>Dans ce cas, l'unité dotée de CE mot-clé gagne un [SUPPRESSION], si possible.<br><i>Par exemple, Logray gagne 2 [AIM] et 1 [DODGE] au début de son activation, grâce à son amélioration Ingrédients Secrets. Il décide d’utiliser son mot-clé Aide et une unité de Tirailleurs Ewok gagne 1 de ces [AIM], et une unité de Frondeurs Ewok gagne l’autre [AIM]. Logray gagne 1 [SUPPRESSION] pour chaque utilisation de son mot-clé Aide. Au total il gagne donc 2 [SUPPRESSION] et 1 [DODGE] de ses Ingrédients Secrets.</i>"
+    <summary>Voir l'ancienne règle</summary>Chaque fois qu'une unité dotée de CE mot-clé est censée gagner un [AIM], [DODGE] ou [SURGE], une autre unité alliée de l'affiliation ou du type spécifié à [RANGE 2] et en LdV peut gagner ce pion à la place. <br>Dans ce cas, l'unité dotée de CE mot-clé gagne un [SUPPRESSION], si possible.<br><i>Par exemple, Logray gagne 2 [AIM] et 1 [DODGE] au début de son activation, grâce à son amélioration Ingrédients Secrets. Il décide d’utiliser son mot-clé Aide et une unité de Tirailleurs Ewok gagne 1 de ces [AIM], et une unité de Frondeurs Ewok gagne l’autre [AIM]. Logray gagne 1 [SUPPRESSION] pour chaque utilisation de son mot-clé Aide. Au total il gagne donc 2 [SUPPRESSION] et 1 [DODGE] de ses Ingrédients Secrets.</i>
 </details>`, 
 
 "ALLIES OF CONVENIENCE - ALLIES DE CIRCONSTANCE": "Les unités dotées de CE mot-clé peuvent donner des ordres à des unités de mercenaires alliées de n'importe quelle affiliation. <br><br>De plus, lors de la création d'armée, les joueurs peuvent inclure une unité de mercenaires supplémentaire dans leur armée sans prendre en compte son rang si au moins une unité dotée de CE mot-clé est présente. <br>Ils ne peuvent cependant pas inclure plus d'unités d'un rang particulier que ce qui est normalement autorisé.", 
@@ -28,7 +28,7 @@ window.MOTS_CLES = {
 
 "BOLSTER X - ASSISTANCE X": `[ERRATUM] As a Card action or a Free Card action, this unit chooses up to X allied units within [RANGE 2]. <br>Each chosen unit gains 1 [SURGE].
  <details class="spoiler-regle">
-    <summary>Voir l'ancienne règle</summary> "En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir jusqu'à X unités alliées à [RANGE 2] : elles gagnent un [SURGE] chacune.", 
+    <summary>Voir l'ancienne règle</summary> En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir jusqu'à X unités alliées à [RANGE 2] : elles gagnent un [SURGE] chacune. 
 </details>`, 
     
 "ASSOCIATE : UNIT NAME - ASSOCIE : NOM D'UNITE": "Pendant la création d'armée, une unité dotée de CE mot-clé ne compte pas dans le nombre maximal d'unités de son rang pouvant être incluses si une unité portant le nom spécifié est incluse dans la même armée.",
@@ -45,7 +45,7 @@ window.MOTS_CLES = {
 
 "BLOCK - BLOCAGE": `[ERRATUM] When this unit is defending, if it spends 1 or more [DODGE] during the Apply Dodge and Cover step, it gains [D_SURGE] : [BLOCK] until the end of that attack.
 <details class="spoiler-regle">
-<summary>Voir l'ancienne règle</summary>"Lorsqu'une unité dotée de CE mot-clé défend, si elle dépense un ou plusieurs [DODGE] au cours de l'étape « Appliquer les esquives et couverts », elle gagne [D_SURGE] : [BLOCK].", 
+<summary>Voir l'ancienne règle</summary>Lorsqu'une unité dotée de CE mot-clé défend, si elle dépense un ou plusieurs [DODGE] au cours de l'étape « Appliquer les esquives et couverts », elle gagne [D_SURGE] : [BLOCK]. 
 </details>`,
     
 "SHIELDED X - BOUCLIER X": "Une unité dotée de CE mot-clé possède X pions Bouclier. Les pions Bouclier appartiennent à l'unité et ne sont pas attribués individuellement à des figurines. <br>Si une unité gagne le mot-clé Bouclier X, elle gagne X pions Bouclier. <br>De même, si une unité perd le mot-clé Bouclier X, elle perd X pions Bouclier. <br>Les pions Bouclier sont recto verso : un côté actif et un côté inactif. Ils entrent toujours en jeu côté actif visible. Lorsqu’une unité retourne un pion Bouclier actif, ce pion devient inactif (le côté inactif du pion est désormais visible). Lorsqu’une unité retourne un pion Bouclier inactif, ce pion devient actif (le côté actif du pion est désormais visible). <br>Tant qu'elle défend contre une attaque à distance, pendant l'étape « Modifier les dés d'attaque », une unité en défense peut retourner n'importe quel nombre de ses pions Bouclier actifs sur leur côté inactif afin d'annuler un résultat [HIT] ou [CRIT] par pion Bouclier ainsi retourné.", 
@@ -54,7 +54,7 @@ window.MOTS_CLES = {
 
 "CALCUL ODDS - CALCUL DE PROBABILITES": `[ERRATUM] As a Card action or a Free Card action, this unit chooses an allied Trooper unit within [RANGE 2] and in LOS. The chosen unit gains 1 [AIM], 1 [DODGE], and 1 [SUPPRESSION].
 <details class="spoiler-regle">
-<summary>Voir l'ancienne règle</summary>"En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir une unité de soldats alliée à [RANGE 2] et en LdV : cette dernière gagne un [AIM], un [DODGE] et un [SUPPRESSION].", 
+<summary>Voir l'ancienne règle</summary>En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir une unité de soldats alliée à [RANGE 2] et en LdV : cette dernière gagne un [AIM], un [DODGE] et un [SUPPRESSION]. 
 </details>`,
     
 "CHARGE": "Après qu'une unité dotée de CE mot-clé a effectué, au cours de son activation, une action Se déplacer qui l'amène au contact d'une figurine ennemie afin d'attaquer au corps-à-corps, cette unité peut effectuer une action Attaquer gratuite contre cette unité en n'utilisant que des armes de corps-à-corps.", 
@@ -181,7 +181,7 @@ window.MOTS_CLES = {
  
 "ATARU MASTERY - MAITRISE DE L'ATARU": `[ERRATUM] This unit can make up to 2 Attack actions during its Activation. <br>When this unit attacks, after the attack is resolved, it gains 1 [DODGE]. <br>When this unit defends, after the attack is resolved, it gains 1 [AIM].
     <details class="spoiler-regle">
-    <summary>Voir l'ancienne règle</summary> "Une unité dotée de CE mot-clé peut effectuer jusqu'à deux actions Attaquer au cours de son activation. <br>Lorsqu'elle attaque, elle gagne un [DODGE] une fois que l'attaque est résolue. <br>Lorsqu'elle défend, elle gagne un [AIM] une fois l'attaque résolue." 
+    <summary>Voir l'ancienne règle</summary> Une unité dotée de CE mot-clé peut effectuer jusqu'à deux actions Attaquer au cours de son activation. <br>Lorsqu'elle attaque, elle gagne un [DODGE] une fois que l'attaque est résolue. <br>Lorsqu'elle défend, elle gagne un [AIM] une fois l'attaque résolue.
 </details>`,
 
 "DJEM SO MASTERY - MAITRISE DU DJEM SO": "Lorsqu'une unité dotée de CE mot-clé défend contre une attaque au corps-à-corps, pendant l'étape « Comparer les résultats », l'unité attaquante subit une blessure si le jet d'attaque contient un ou plusieurs résultats vierges.",
