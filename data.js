@@ -40,8 +40,11 @@ window.MOTS_CLES = {
 
 "WOUND X - BLESSURE X": "La première fois qu'une unité dotée de CE mot-clé entre en jeu, cette unité subit X blessures.", 
 
-"BLOCK - BLOCAGE": "Lorsqu'une unité dotée de CE mot-clé défend, si elle dépense un ou plusieurs [DODGE] au cours de l'étape « Appliquer les esquives et couverts », elle gagne [D_SURGE] : [BLOCK].", 
-
+"BLOCK - BLOCAGE": `[ERRATUM] When this unit is defending, if it spends 1 or more [DODGE] during the Apply Dodge and Cover step, it gains [D_SURGE] : [BLOCK] until the end of that attack.
+<details class="spoiler-regle">
+<summary>Voir l'ancienne règle</summary>"Lorsqu'une unité dotée de CE mot-clé défend, si elle dépense un ou plusieurs [DODGE] au cours de l'étape « Appliquer les esquives et couverts », elle gagne [D_SURGE] : [BLOCK].", 
+</details>`,
+    
 "SHIELDED X - BOUCLIER X": "Une unité dotée de CE mot-clé possède X pions Bouclier. Les pions Bouclier appartiennent à l'unité et ne sont pas attribués individuellement à des figurines. <br>Si une unité gagne le mot-clé Bouclier X, elle gagne X pions Bouclier. <br>De même, si une unité perd le mot-clé Bouclier X, elle perd X pions Bouclier. <br>Les pions Bouclier sont recto verso : un côté actif et un côté inactif. Ils entrent toujours en jeu côté actif visible. Lorsqu’une unité retourne un pion Bouclier actif, ce pion devient inactif (le côté inactif du pion est désormais visible). Lorsqu’une unité retourne un pion Bouclier inactif, ce pion devient actif (le côté actif du pion est désormais visible). <br>Tant qu'elle défend contre une attaque à distance, pendant l'étape « Modifier les dés d'attaque », une unité en défense peut retourner n'importe quel nombre de ses pions Bouclier actifs sur leur côté inactif afin d'annuler un résultat [HIT] ou [CRIT] par pion Bouclier ainsi retourné.", 
 
 "CACHE": "Pendant la mise en place, une unité équipée d'une carte Amélioration dotée de CE mot-clé place le ou les pions indiqués sur la carte où figure le mot-clé Cache. L’unité peut dépenser ces pions, même si une ou plusieurs des figurines ajoutées à l'unité grâce à cette carte sont vaincues.", 
