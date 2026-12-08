@@ -26,8 +26,11 @@ window.MOTS_CLES = {
 
 "SCALE - ASCENSION": "Lorsqu'une unité dotée de CE mot-clé grimpe, elle peut se déplacer d'une distance verticale de hauteur 2 maximum. <br>Lorsqu'une unité dotée de CE mot-clé effectue un déplacement, elle ne réduit pas sa vitesse maximale lorsqu'elle entre dans un terrain difficile, en sort ou le traverse.", 
 
-"BOLSTER X - ASSISTANCE X": "En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir jusqu'à X unités alliées à [RANGE 2] : elles gagnent un [SURGE] chacune.", 
-
+"BOLSTER X - ASSISTANCE X": `[ERRATUM] As a Card action or a Free Card action, this unit chooses up to X allied units within [RANGE 2]. <br>Each chosen unit gains 1 [SURGE].
+ <details class="spoiler-regle">
+    <summary>Voir l'ancienne règle</summary> "En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir jusqu'à X unités alliées à [RANGE 2] : elles gagnent un [SURGE] chacune.", 
+</details>`, 
+    
 "ASSOCIATE : UNIT NAME - ASSOCIE : NOM D'UNITE": "Pendant la création d'armée, une unité dotée de CE mot-clé ne compte pas dans le nombre maximal d'unités de son rang pouvant être incluses si une unité portant le nom spécifié est incluse dans la même armée.",
 
 "ATTACK RUN - ATTAQUE IMPETUEUSE": "Au début de son activation, une unité dotée de CE mot-clé peut augmenter ou diminuer sa vitesse maximale de 1 jusqu'à la fin de cette activation.", 
