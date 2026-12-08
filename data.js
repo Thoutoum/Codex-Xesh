@@ -52,8 +52,11 @@ window.MOTS_CLES = {
 
 "CACHE": "Pendant la mise en place, une unité équipée d'une carte Amélioration dotée de CE mot-clé place le ou les pions indiqués sur la carte où figure le mot-clé Cache. L’unité peut dépenser ces pions, même si une ou plusieurs des figurines ajoutées à l'unité grâce à cette carte sont vaincues.", 
 
-"CALCUL ODDS - CALCUL DE PROBABILITES": "En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir une unité de soldats alliée à [RANGE 2] et en LdV : cette dernière gagne un [AIM], un [DODGE] et un [SUPPRESSION].", 
-
+"CALCUL ODDS - CALCUL DE PROBABILITES": `[ERRATUM] As a Card action or a Free Card action, this unit chooses an allied Trooper unit within [RANGE 2] and in LOS. The chosen unit gains 1 [AIM], 1 [DODGE], and 1 [SUPPRESSION].
+<details class="spoiler-regle">
+<summary>Voir l'ancienne règle</summary>"En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir une unité de soldats alliée à [RANGE 2] et en LdV : cette dernière gagne un [AIM], un [DODGE] et un [SUPPRESSION].", 
+</details>`,
+    
 "CHARGE": "Après qu'une unité dotée de CE mot-clé a effectué, au cours de son activation, une action Se déplacer qui l'amène au contact d'une figurine ennemie afin d'attaquer au corps-à-corps, cette unité peut effectuer une action Attaquer gratuite contre cette unité en n'utilisant que des armes de corps-à-corps.", 
 
 "JEDI HUNTER - CHASSEUR DE JEDI": "Lorsqu'une unité dotée de CE mot-clé attaque une unité dont la barre d'amélioration affiche une icône d’amélioration [FORCE], elle gagne [A_SURGE] : [HIT].",
