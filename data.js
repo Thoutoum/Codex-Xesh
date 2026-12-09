@@ -137,7 +137,7 @@ window.MOTS_CLES = {
 
 "SCOUTING PARTY X - EQUIPE D'ECLAIREURS X": "Pendant la mise en place, le joueur contrôlant une unité dotée de CE mot-clé peut choisir jusqu'à X unités de soldats alliées appartenant à la même faction ou affiliation que cette unité et qui ne sont pas dotées du mot-clé Éclaireur. Chaque unité choisie gagne le mot-clé Éclaireur X jusqu'à la fin de la partie, X étant égal à la valeur d'Éclaireur X de l'unité dotée du mot-clé Équipe d'Éclaireurs X.", 
 
-"RETINUE : UNIT/UNIT TYPE - ESCORTE : NOM/TYPE D'UNITE": `[ERRATUM] At the start of each Activation Phase, if this unit is within [RANGE 2] of 1 or more speci¬fied allied units, this unit may gain either 1 [AIM] or 1 [DODGE] .<br> Additionally, this unit ignores the [TROUPIER] Rank requirement to provide Backup to a specified unit.
+"RETINUE : UNIT/UNIT TYPE - ESCORTE : NOM/TYPE D'UNITE": `[ERRATUM] At the start of each Activation Phase, if this unit is within [RANGE 2] of 1 or more specified allied units, this unit may gain either 1 [AIM] or 1 [DODGE] .<br> Additionally, this unit ignores the [TROUPIER] Rank requirement to provide Backup to a specified unit.
 <details class="spoiler-regle">
  <summary>Voir l'ancienne règle</summary> Au début de la Phase d'Activation, si une unité dotée de CE mot-clé se trouve à [RANGE 2] d'une autre unité ou type d'unité allié(e) spécifié(e) par CE mot-clé, elle gagne soit un [AIM], soit un [DODGE]. <br><br>De plus, une unité dotée de CE mot-clé ignore le prérequis de rang [TROUPIER] pour prêter main-forte à l'unité spécifiée.
  </details>`,
