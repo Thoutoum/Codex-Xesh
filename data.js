@@ -325,7 +325,7 @@ window.MOTS_CLES = {
 
 "DISENGAGE - RETRAIT": "Tant qu'une unité de soldats dotée de CE mot-clé est engagée avec une seule unité ennemie, elle peut effectuer des déplacements normalement.", 
 
-"FLEXIBLE RESPONSE X - RIPOSTE GRADUEE X": ` [ERRATUM] During Army Building, this unit must equip X or more [ARME-LOURDE] upgrades.
+"FLEXIBLE RESPONSE X - RIPOSTE GRADUEE X": ` [ERRATUM] During Army Building, this unit must equip X or more [ARME_LOURDE] upgrades.
 <details class="spoiler-regle">
  <summary>Voir l'ancienne règle</summary> Pendant la création d'armée, une unité dotée de CE mot-clé doit s'équiper de X [ARME_LOURDE]. 
  </details>`,
