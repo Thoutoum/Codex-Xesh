@@ -11,7 +11,7 @@ window.MOTS_CLES = {
 
 "VICIOUS - ???": "[ERRATUM] When this unit makes an attack, during the Form Attack Pool step, choose 1 of its Attack Pools. <br>For each Suppression token the unit defending against that Attack Pool has, this unit may upgrade X attack dice in that Attack Pool.",
 
-"WINGMAN : UNIT NAME/UNIT TYPE - ???": "[ERRATUM] Once per Turn, when this unit gains an Aim token or a Dodge token, choose an allied unit with the unit name or unit type speci¬ed by this unit’s Wingman keyword. The chosen unit gains a token of the corresponding type. A unit cannot use Wingman on a token it gains due to this keyword.",
+"WINGMAN : UNIT NAME/UNIT TYPE - ???": "[ERRATUM] Once per Turn, when this unit gains an [AIM] or a [DODGE], choose an allied unit with the unit name or unit type specified by this unit’s Wingman keyword. <br>The chosen unit gains a token of the corresponding type. <br><br>A unit cannot use Wingman on a token it gains due to this keyword.",
 
 "BOMB - ???": "[ERRATUM] A unit cannot add a weapon that has the Bomb keyword to an Attack Pool and make a free attack with the Strafe X keyword during the same Activation.",
 
