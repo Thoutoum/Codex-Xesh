@@ -1,7 +1,7 @@
 // Contenu du fichier data.js
 window.MOTS_CLES = {
 
-"ELUSIVE - ???": "[ERRATUM] This unit gains 1 [DODGE] when one of the following conditions are met: <br>• An enemy Flying Vehicle ends a Cruising Move or Combat Move with this unit in its front arc. <br>• An enemy unit Breaks Off and this unit is undeployed.,
+"ELUSIVE - ???": "[ERRATUM] This unit gains 1 [DODGE] when one of the following conditions are met: <br>• An enemy Flying Vehicle ends a Cruising Move or Combat Move with this unit in its front arc. <br>• An enemy unit Breaks Off and this unit is undeployed.",
     
 "HARD BREAK - ???": "[ERRATUM] As a Card action or a Free Card action, this unit may rotate its unit leader's base up to 90° to the left or right, keeping the center of the base in the same place.",
 
