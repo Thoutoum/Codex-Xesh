@@ -1,6 +1,26 @@
 // Contenu du fichier data.js
 window.MOTS_CLES = {
 
+"ELUSIVE - ???": "[ERRATUM] This unit gains 1 [DODGE] when one of the following conditions are met: <br>• An enemy Flying Vehicle ends a Cruising Move or Combat Move with this unit in its front arc. <br>• An enemy unit Breaks Off and this unit is undeployed.,
+    
+"HARD BREAK - ???": "[ERRATUM] As a Card action or a Free Card action, this unit may rotate its unit leader's base up to 90° to the left or right, keeping the center of the base in the same place.",
+
+"JINK - ???": "[ERRATUM] When this unit defends against an enemy Ranged attack, before rolling its Cover Pool, it may gain a Jink token. While a unit has a Jink token, it rolls red defense instead of white defense dice when rolling its Cover Pool and cannot make attacks. At the end of this unit’s Activation, it loses all Jink tokens it has. A unit may only have 1 Jink token at a time.",
+
+"SWARM - ???": "[ERRATUM] When this unit attacks an enemy unit that is within another allied Flying Vehicle unit's front arc, upgrade 2 of this unit's attack dice.",
+
+"VICIOUS - ???": "[ERRATUM] When this unit makes an attack, during the Form Attack Pool step, choose 1 of its Attack Pools. <br>For each Suppression token the unit defending against that Attack Pool has, this unit may upgrade X attack dice in that Attack Pool.",
+
+"WINGMAN : UNIT NAME/UNIT TYPE - ???": "[ERRATUM] Once per Turn, when this unit gains an Aim token or a Dodge token, choose an allied unit with the unit name or unit type speci¬ed by this unit’s Wingman keyword. The chosen unit gains a token of the corresponding type. A unit cannot use Wingman on a token it gains due to this keyword.",
+
+"BOMB - ???": "[ERRATUM] A unit cannot add a weapon that has the Bomb keyword to an Attack Pool and make a free attack with the Strafe X keyword during the same Activation.",
+
+"CONCUSSIVE - ???": "[ERRATUM] When a unit defends against an Attack Pool that contains one or more weapons with the Concussive keyword, if the defending unit has Cover at the start of the Roll Cover Pool step, add 1 [HIT] to the attack roll.",
+
+"STRAFE - ???": "[ERRATUM] After a unit that has 1 or more weapons that have the Strafe X keyword makes a Cruising Move, it may make a free attack using only those weapons. <br>During this attack, downgrade X red attack dice in the Attack Pool.",
+
+"TOUGH - ???": "[ERRATUM] A miniature with the Tough keyword can be assigned Wounds even if it is the unit leader or is not the miniature with the most Wound tokens in the unit.",
+    
 "COMPLETE THE MISSION - ACCOMPLIR LA MISSION": "Pendant la mise en place, pour chaque unité dotée de CE mot-clé, placez un pion Mission prioritaire (pion Avantage) allié sur le champ de bataille, en territoire contesté. Tant qu'une unité dotée de CE mot-clé se trouve à [RANGE 1] d'un ou plusieurs pions Mission prioritaire alliés, cette unité gagne [D_SURGE] : [BLOCK]. Lorsqu'une unité dotée de CE mot-clé attaque une unité ennemie à [RANGE 1] d'un ou plusieurs pions Mission prioritaire alliés, la réserve d'attaque de l'unité attaquante gagne le mot-clé CRITIQUE 2.",
 
 "NIMBLE - AGILE": "Après qu'une unité dotée de CE mot-clé a défendu contre une attaque, si elle a dépensé au moins un [DODGE] à n'importe quel moment de la séquence d'attaque, elle gagne un [DODGE].",
@@ -59,27 +79,39 @@ window.MOTS_CLES = {
     
 "CHARGE": "Après qu'une unité dotée de CE mot-clé a effectué, au cours de son activation, une action Se déplacer qui l'amène au contact d'une figurine ennemie afin d'attaquer au corps-à-corps, cette unité peut effectuer une action Attaquer gratuite contre cette unité en n'utilisant que des armes de corps-à-corps.", 
 
-"JEDI HUNTER - CHASSEUR DE JEDI": "Lorsqu'une unité dotée de CE mot-clé attaque une unité dont la barre d'amélioration affiche une icône d’amélioration [FORCE], elle gagne [A_SURGE] : [HIT].",
+"JEDI HUNTER - CHASSEUR DE JEDI": ` [ERRATUM] When this unit attacks a unit that has a [FORCE] upgrade icon on its upgrade bar, the attacking unit gains [A_SURGE] : [CRIT] until the end of the attack.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Lorsqu'une unité dotée de CE mot-clé attaque une unité dont la barre d'amélioration affiche une icône d’amélioration [FORCE], elle gagne [A_SURGE] : [HIT].
+ </details>`,
 
 "ADVANCED TARGETING : UNIT TYPE X - CIBLAGE AVANCE : TYPE D'UNITE X": "Lorsqu'une unité dotée de CE mot-clé effectue une attaque contre une unité ennemie du type spécifié, pendant l'étape « Constituer la réserve d'attaque », elle peut gagner X [AIM]. <br>Une unité qui utilise CE mot-clé ne peut constituer qu'une réserve d'attaque et saute l'étape « Déclarer un défenseur supplémentaire » de la séquence d'attaque.", 
 
 "TARGET X - CIBLE X": "Après qu'une unité dotée de CE mot-clé a reçu un ordre, elle gagne X [AIM].", 
 
-"FIELD COMMANDER - COMMANDANT DES OPÉRATIONS": "Pendant la création d'armée, une armée incluant une unité dotée de CE mot-clé peut ignorer le nombre minimal de rangs [COMMANDANT] autorisés. <br>Si l'armée d'un joueur ne contient pas d'unité [COMMANDANT] pendant la mise en place, mais qu'elle contient une unité dotée de CE mot-clé, cette unité gagne un pion Commandant. <br>Lorsqu'un joueur révèle une carte Commandement non spécifique à [COMMANDANT] ou [AGENT], il peut nommer une unité alliée dotée de CE mot-clé comme Commandant, lui permettant ainsi de donner des ordres. <br>Une unité dotée de CE mot-clé n'est pas un [COMMANDANT] et n'est considérée comme tel que pour donner des ordres avec une carte Commandement au cours de la Phase de Commandement.<br>Une unité dotée de CE mot-clé est considérée comme un [COMMANDANT] de cette faction ou affiliation lorsque vous créez votre main de commandement. <br>De plus, si une unité alliée se trouve à [RANGE 3] de l'unité possédant le pion Commandement et que les deux unités appartiennent à la même faction ou affiliation, cette unité alliée peut considérer que l’unité dotée de CE mot-clé est une unité [COMMANDANT] ayant une valeur de COURAGE de 2.",
- 
+"FIELD COMMANDER - COMMANDANT DES OPÉRATIONS": ` [ERRATUM] During Army Building, an army that includes one or more units with the Field Commander keyword may ignore the minimum [COMMANDANT] Rank Requirement. <br>At the start of each Command Phase, if a player has no undefeated [COMMANDANT] units and if no allied units have a Commander token, this unit gains a Commander token. <br>If this unit has a Commander token, allied units within 3 that share the same Faction or Affiliation treat this unit as a [COMMANDANT] unit with “COURAGE” of 2. <br>Additionally, a unit with the Field Commander keyword counts as a [COMMANDANT] unit of that Faction or Affiliation when building a Command Hand.
+<details class="spoiler-regle">
+<summary>Voir l'ancienne règle</summary> Pendant la création d'armée, une armée incluant une unité dotée de CE mot-clé peut ignorer le nombre minimal de rangs [COMMANDANT] autorisés. <br>Si l'armée d'un joueur ne contient pas d'unité [COMMANDANT] pendant la mise en place, mais qu'elle contient une unité dotée de CE mot-clé, cette unité gagne un pion Commandant. <br>Lorsqu'un joueur révèle une carte Commandement non spécifique à [COMMANDANT] ou [AGENT], il peut nommer une unité alliée dotée de CE mot-clé comme Commandant, lui permettant ainsi de donner des ordres. <br>Une unité dotée de CE mot-clé n'est pas un [COMMANDANT] et n'est considérée comme tel que pour donner des ordres avec une carte Commandement au cours de la Phase de Commandement.<br>Une unité dotée de CE mot-clé est considérée comme un [COMMANDANT] de cette faction ou affiliation lorsque vous créez votre main de commandement. <br>De plus, si une unité alliée se trouve à [RANGE 3] de l'unité possédant le pion Commandement et que les deux unités appartiennent à la même faction ou affiliation, cette unité alliée peut considérer que l’unité dotée de CE mot-clé est une unité [COMMANDANT] ayant une valeur de COURAGE de 2.
+</details>`,
+    
 "GUIDANCE - CONSEILS : TYPE D'UNITE": "Lorsqu'une unité utilise l'action de carte Conseils, choisissez une autre unité alliée du type spécifié et située à [RANGE 2]. L'unité choisie effectue une action gratuite autre qu'Attaquer.", 
 
 "COMPEL : RANK/UNIT TYPE - CONTRAINTE : RANG/TYPE D'UNITE": "Après qu'une autre unité de soldats non-droïdes alliée correspondant au rang ou type indiqué située à [RANGE 2] d'une unité alliée dotée de CE mot-clé a effectué son étape « Se rallier », si elle est démoralisée mais pas paniquée, au début de son étape « Effectuer des actions », elle peut gagner un [SUPPRESSION] pour effectuer une action Se déplacer gratuite.", 
 
 "COORDINATE : UNITE NAME/UNIT TYPE - COORDINATION : NOM/TYPE D'UNITE": "Après qu'une unité dotée de CE mot-clé a reçu un ordre, elle peut donner un ordre à une unité alliée à [RANGE 1] qui porte le nom ou est du type spécifié. <br>Une unité pour laquelle sont spécifiés plusieurs noms ou types d'unités ne peut donner un ordre qu'à une seule de ces unités en utilisant CE mot-clé. <br>Si une unité déjà dotée de CE mot-clé gagne ce mot-clé une seconde fois, cette unité peut choisir à quelles cibles elle donne un ordre parmi les unités spécifiées sur les deux mots-clés : elle ne donne pas deux ordres.", 
 
-"UNCANNY LUCK X - COUP DE CHANCE X": "Tant qu'une unité dotée de CE mot-clé défend contre une attaque, elle peut relancer jusqu'à X de ses dés de défense au cours de l'étape « Relancer les dés de défense ». Tous les dés relancés grâce à CE mot-clé doivent l'être en même temps, et chaque dé ne peut pas être relancé plus d'une fois.", 
+"UNCANNY LUCK X - COUP DE CHANCE X": `[ERRATUM] When this unit defends, it may reroll up to X defense dice during the Reroll Defense Dice step.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Tant qu'une unité dotée de CE mot-clé défend contre une attaque, elle peut relancer jusqu'à X de ses dés de défense au cours de l'étape « Relancer les dés de défense ». Tous les dés relancés grâce à CE mot-clé doivent l'être en même temps, et chaque dé ne peut pas être relancé plus d'une fois.
+ </details>`,
 
 "COVER X - COUVERT X": "Une unité dotée de CE mot-clé qui défend contre une attaque comportant au moins une arme à distance améliore, pendant l'étape « Appliquer les esquives et couverts », la valeur numérique de son couvert d'un nombre égal à X.", 
 
 "DEFEND X - DEFENSE X": "Après qu'une unité dotée de CE mot-clé a reçu un ordre, elle gagne X [DODGE].", 
 
-"DEFLECT - DEFLEXION": "Tant qu'une unité dotée de CE mot-clé défend contre une attaque à distance ou utilise le mot-clé Gardien X, sa fenêtre de conversion d'adrénaline gagne [D_SURGE] : [BLOCK]. <br>De plus, pendant l'étape « Convertir les adrénalines de défense », avant de convertir les résultats [D_SURGE], l'attaquant subit une blessure si le joueur a obtenu au moins un résultat [D_SURGE] dans son jet de défense. <br><br>Quand une unité ayant CE mot-clé utilise le mot-clé Gardien X, avant de convertir des adrénalines de défense avec le mot-clé Maîtrise du Soresu, l'attaquant subit une blessure si au moins un des dés lancés par le mot-clé Gardien X a produit au moins un résultat [D_SURGE]. <br><br>Si le mot-clé Déflexion permet de vaincre l'unité attaquante, l'attaque continue et le défenseur peut toujours subir des blessures. <br>Tant qu'une unité défend ou utilise le mot-clé Gardien X contre une attaque dont la réserve d'attaque contient uniquement des armes dotées du mot-clé Haute Vélocité, le mot-clé Déflexion n'a pas d'effet.", 
+"DEFLECT - DEFLEXION": `[ERRATUM] While this unit defends against a Ranged attack, before converting [D_SURGE] results, its surge conversion chart gains [D_SURGE] : [BLOCK], and if there is at least 1 [D_SURGE] result in the roll, the attacker suffers 1 Wound.<br>When a unit with the Defect keyword uses the Guardian X keyword, before converting [D_SURGE] results, the attacker suffers 1 Wound if at least 1 of the dice rolled with Guardian X rolled a [D_SURGE].<br><br>While defending or using the Guardian X keyword against an attack made only with weapons that have the High Velocity keyword, the Defect keyword has no effect.<br><br> If the Defect keyword causes the attacking unit to be defeated, the attack continues, and the defender can still suffer Wounds.
+<details class="spoiler-regle">
+<summary>Voir l'ancienne règle</summary> Tant qu'une unité dotée de CE mot-clé défend contre une attaque à distance ou utilise le mot-clé Gardien X, sa fenêtre de conversion d'adrénaline gagne [D_SURGE] : [BLOCK]. <br>De plus, pendant l'étape « Convertir les adrénalines de défense », avant de convertir les résultats [D_SURGE], l'attaquant subit une blessure si le joueur a obtenu au moins un résultat [D_SURGE] dans son jet de défense. <br><br>Quand une unité ayant CE mot-clé utilise le mot-clé Gardien X, avant de convertir des adrénalines de défense avec le mot-clé Maîtrise du Soresu, l'attaquant subit une blessure si au moins un des dés lancés par le mot-clé Gardien X a produit au moins un résultat [D_SURGE]. <br><br>Si le mot-clé Déflexion permet de vaincre l'unité attaquante, l'attaque continue et le défenseur peut toujours subir des blessures. <br>Tant qu'une unité défend ou utilise le mot-clé Gardien X contre une attaque dont la réserve d'attaque contient uniquement des armes dotées du mot-clé Haute Vélocité, le mot-clé Déflexion n'a pas d'effet. 
+</details>`,
 
 "DEMORALIZE X - DEMORALISER X": "Après qu'une unité dotée de CE mot-clé a effectué son étape « Se rallier », ajoutez jusqu'à X [SUPPRESSION] à des unités ennemies à [RANGE 2].", 
 
@@ -105,7 +137,10 @@ window.MOTS_CLES = {
 
 "SCOUTING PARTY X - EQUIPE D'ECLAIREURS X": "Pendant la mise en place, le joueur contrôlant une unité dotée de CE mot-clé peut choisir jusqu'à X unités de soldats alliées appartenant à la même faction ou affiliation que cette unité et qui ne sont pas dotées du mot-clé Éclaireur. Chaque unité choisie gagne le mot-clé Éclaireur X jusqu'à la fin de la partie, X étant égal à la valeur d'Éclaireur X de l'unité dotée du mot-clé Équipe d'Éclaireurs X.", 
 
-"RETINUE : UNIT/UNIT TYPE - ESCORTE : NOM/TYPE D'UNITE": "Au début de la Phase d'Activation, si une unité dotée de CE mot-clé se trouve à [RANGE 2] d'une autre unité ou type d'unité allié(e) spécifié(e) par CE mot-clé, elle gagne soit un [AIM], soit un [DODGE]. <br><br>De plus, une unité dotée de CE mot-clé ignore le prérequis de rang [TROUPIER] pour prêter main-forte à l'unité spécifiée. ", 
+"RETINUE : UNIT/UNIT TYPE - ESCORTE : NOM/TYPE D'UNITE": `[ERRATUM] At the start of each Activation Phase, if this unit is within [RANGE 2] of 1 or more speci¬fied allied units, this unit may gain either 1 [AIM] or 1 [DODGE] .<br> Additionally, this unit ignores the [TROUPIER] Rank requirement to provide Backup to a specified unit.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Au début de la Phase d'Activation, si une unité dotée de CE mot-clé se trouve à [RANGE 2] d'une autre unité ou type d'unité allié(e) spécifié(e) par CE mot-clé, elle gagne soit un [AIM], soit un [DODGE]. <br><br>De plus, une unité dotée de CE mot-clé ignore le prérequis de rang [TROUPIER] pour prêter main-forte à l'unité spécifiée.
+ </details>`,
 
 "EXEMPLAR - EXEMPLAIRE": "Tant qu'elle attaque ou défend, si une unité alliée se trouve à [RANGE 2] et en LdV d'une ou plusieurs unités alliées dotées de CE mot-clé et qui appartiennent à la même faction ou affiliation que l'unité attaquante ou en défense, cette unité attaquante ou en défense peut dépenser un [AIM], [DODGE] ou [SURGE] appartenant à une de ces unités dotées de CE mot-clé comme si cette unité attaquante ou en défense possédait le pion.", 
 
@@ -137,13 +172,22 @@ window.MOTS_CLES = {
 
 "RELENTLESS - IMPLACABLE": "Après qu'une unité dotée de CE mot-clé a effectué au cours de son activation une action Se Déplacer, elle peut effectuer une action Attaquer gratuite.", 
 
-"UNSTOPPABLE - INARRETABLE": "Une unité dotée de CE mot-clé est éligible pour s'activer pendant la Phase d'Activation tant qu'elle possède au maximum 1 pion Ordre. Cette unité ne peut jamais posséder plus d'un pion Ordre face visible. <br>Tant que cette unité n'est pas vaincue, lors de la constitution de sa réserve d'ordres, le joueur qui la contrôle ajoute à sa réserve d'ordres un pion Ordre supplémentaire correspondant au rang de cette unité.", 
+"UNSTOPPABLE - INARRETABLE": `[ERRATUM] This unit is eligible to activate during the Activation Phase while it has 1 or fewer Order tokens. <br><br>This unit may never have more than 1 faceup Order token. <br><br>While this unit is not defeated, when its controlling player is creating their Order Pool, they add an additional Order token corresponding to this unit’s Rank to their Order Pool. <br><br>During the Command Phase, when counting undefeated units during the Create the Pass Pool step, this unit counts as two units.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Une unité dotée de CE mot-clé est éligible pour s'activer pendant la Phase d'Activation tant qu'elle possède au maximum 1 pion Ordre. Cette unité ne peut jamais posséder plus d'un pion Ordre face visible. <br>Tant que cette unité n'est pas vaincue, lors de la constitution de sa réserve d'ordres, le joueur qui la contrôle ajoute à sa réserve d'ordres un pion Ordre supplémentaire correspondant au rang de cette unité.
+ </details>`,
 
-"INCOGNITO": "Une unité dotée de CE mot-clé ne peut pas être attaquée par des unités ennemies se trouvant au-delà de [RANGE 1] de cette dernière. <br>De plus, elle ne peut pas contester d'objectifs, ni prêter main-forte. <br>Si une unité dotée de CE mot-clé effectue une attaque ou défend contre une attaque, elle perd toutes les règles spéciales de CE mot-clé jusqu'à la fin de la partie. <br><br>De plus, au début de l'activation d'une unité dotée de CE mot-clé, elle peut choisir de perdre les règles spéciales du mot-clé Incognito jusqu'à la fin de la partie.", 
+"INCOGNITO": ` [ERRATUM] This unit: <br>• Cannot be attacked by enemy Flying Vehicles. <br>• Cannot be attacked by units that are not within 1 of it. <br>• Cannot Contest Objectives. <br>• Cannot provide Backup. <br>If this unit makes an attack or defends against an attack, it loses Incognito. <br>Additionally, at the start of this unit's Activation it may choose to lose Incognito.
+<details class="spoiler-regle">
+<summary>Voir l'ancienne règle</summary> Une unité dotée de CE mot-clé ne peut pas être attaquée par des unités ennemies se trouvant au-delà de [RANGE 1] de cette dernière. <br>De plus, elle ne peut pas contester d'objectifs, ni prêter main-forte. <br>Si une unité dotée de CE mot-clé effectue une attaque ou défend contre une attaque, elle perd toutes les règles spéciales de CE mot-clé jusqu'à la fin de la partie. <br><br>De plus, au début de l'activation d'une unité dotée de CE mot-clé, elle peut choisir de perdre les règles spéciales du mot-clé Incognito jusqu'à la fin de la partie.
+</details>`,
 
 "UNCONCERNED - INDIFFERENT": "Une unité dotée de CE mot-clé ne peut pas bénéficier d'un couvert, et les figurines de cette unité ne peuvent être ni réparées ni restaurées.", 
 
-"INDOMITABLE - INDOMPTABLE": "Lorsqu'une unité dotée de CE mot-clé effectue son étape « Se rallier », elle lance des dés de défense rouges à la place de dés de défense blancs.", 
+"INDOMITABLE - INDOMPTABLE": ` [ERRATUM] When this unit Rallies, it rolls red defense dice instead of white defense dice.
+<details class="spoiler-regle">
+<summary>Voir l'ancienne règle</summary> Lorsqu'une unité dotée de CE mot-clé effectue son étape « Se rallier », elle lance des dés de défense rouges à la place de dés de défense blancs.
+</details>`,
 
 "INFILTRATE - INFILTRATION": "Au début de l'activation d'une unité non déployée dotée de CE mot-clé, elle peut se déployer en plaçant son Chef d'unité intégralement en territoire allié. <br>Ensuite, les autres figurines de cette unité sont placées en cohésion avec leur Chef d'unité et intégralement en territoire allié. <br>Les figurines ne peuvent pas chevaucher le terrain infranchissable lorsqu'elles sont placées en utilisant CE mot-clé.", 
 
@@ -153,11 +197,17 @@ window.MOTS_CLES = {
 
 "IMPERVIOUS - INSENSIBLE": "Quand une unité dotée de CE mot-clé devrait avoir 1 ou plusieurs résultats [BLOCK] annulés par le mot-clé Perforant X, annulez en un de moins.",
 
-"INSPIRE X - INSPIRATION X": "À la fin de l'activation d'une unité dotée de CE mot-clé, retirez au total jusqu'à X [SUPPRESSION] d'autres unités alliées à [RANGE 2].", 
-
+"INSPIRE X - INSPIRATION X": ` [ERRATUM] When this unit ends its Activation, remove up to X total [SUPPRESSION] tokens from other allied units within [RANGE 2].
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> À la fin de l'activation d'une unité dotée de CE mot-clé, retirez au total jusqu'à X [SUPPRESSION] d'autres unités alliées à [RANGE 2].
+ </details>`,
+    
 "SELF-PRESERVATION - INSTINCT DE SURVIE": "Lorsque vous vérifiez si une unité dotée de CE mot-clé panique, cette unité ne peut pas utiliser la valeur de courage des unités n'appartenant pas à la même affiliation.",
 
-"INTERROGATE - INTERROGATOIRE": "Pendant la Phase de Commandement, si un joueur révèle une carte Commandement qui appartient à une unité se trouvant à [RANGE 1] d'une ou plusieurs unités ennemies dotées de CE mot-clé et que les joueurs sont à égalité pour la priorité, considérez cette carte Commandement comme affichant un point lumineux supplémentaire.", 
+"INTERROGATE - INTERROGATOIRE": ` [ERRATUM] When determining priority, if there is a tie and if this unit is within [RANGE 1] of 1 or more enemy [COMMANDANT] units or enemy units with the Field Commander keyword, the player that controls this unit becomes Favored until the end of the Round. <br>A player that is Favored may reroll the die for determining which player chooses who has priority. <br>If both players are Favored, neither player may reroll that die.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Pendant la Phase de Commandement, si un joueur révèle une carte Commandement qui appartient à une unité se trouvant à [RANGE 1] d'une ou plusieurs unités ennemies dotées de CE mot-clé et que les joueurs sont à égalité pour la priorité, considérez cette carte Commandement comme affichant un point lumineux supplémentaire.
+ </details>`,
 
 "DAUNTLESS - INTREPIDE": "Après qu'une unité de soldats non-droïdes dotée de CE mot-clé a effectué son étape « Se rallier », si elle est démoralisée mais pas paniquée, au début de son étape « Effectuer des actions », elle peut gagner un [SUPPRESSION] afin d'effectuer une action Se déplacer gratuite. <br><br>Une unité dotée de CE mot-clé ne peut pas être affectée par le mot-clé Contrainte.",
 
@@ -186,12 +236,18 @@ window.MOTS_CLES = {
 
 "DJEM SO MASTERY - MAITRISE DU DJEM SO": "Lorsqu'une unité dotée de CE mot-clé défend contre une attaque au corps-à-corps, pendant l'étape « Comparer les résultats », l'unité attaquante subit une blessure si le jet d'attaque contient un ou plusieurs résultats vierges.",
 
-"JAR'KRAY MASTERY - MAITRISE DU JAR'KAI": "Tant qu'elle effectue une attaque au corps-à-corps, une unité dotée de CE mot-clé peut, après avoir converti les adrénalines d'attaque au cours de l'étape « Convertir les adrénalines d'attaque », dépenser n'importe quel nombre de [DODGE]. <br>Pour chaque [DODGE] ainsi dépensé, transformez un résultat vierge en un résultat [HIT] ou un résultat [HIT] en un résultat [CRIT], ou bien dépensez deux [DODGE] pour transformer un résultat vierge en résultat [CRIT].", 
+"JAR'KRAY MASTERY - MAITRISE DU JAR'KAI": ` [ERRATUM] When this unit makes a Melee attack, at the end of the Convert Attack Surges step, it may spend any number of Dodge tokens. For each Dodge token spent in this way, change a Blank result to a [HIT] result or a [HIT] result to a [CRIT] result. A dice may be chosen more than once in this way.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Tant qu'elle effectue une attaque au corps-à-corps, une unité dotée de CE mot-clé peut, après avoir converti les adrénalines d'attaque au cours de l'étape « Convertir les adrénalines d'attaque », dépenser n'importe quel nombre de [DODGE]. <br>Pour chaque [DODGE] ainsi dépensé, transformez un résultat vierge en un résultat [HIT] ou un résultat [HIT] en un résultat [CRIT], ou bien dépensez deux [DODGE] pour transformer un résultat vierge en résultat [CRIT].
+ </details>`,
 
 "JUYO MASTERY - MAITRISE DU JUYO": "Tant qu'une unité dotée de CE mot-clé possède un ou plusieurs pions Blessure, elle peut effectuer une action supplémentaire pendant son activation. <br>Une unité dotée de CE mot-clé ne peut effectuer que deux actions Se déplacer pendant son activation, actions gratuites incluses.", 
 
-"MAKASHI MASTERY - MAITRISE DU MAKASHI": "Tant qu'une unité dotée de CE mot-clé effectue une attaque au corps-à-corps, pendant l'étape « Choisir les armes et rassembler les dés », elle peut réduire de 1 la valeur de Perforant X d'une arme de la réserve d'attaque. <br>Dans ce cas, le défenseur ne peut pas utiliser les mots-clés Immunité : perforant au corps-à-corps, Immunité : perforant et Insensible au cours de cette attaque.", 
- 
+"MAKASHI MASTERY - MAITRISE DU MAKASHI": `[ERRATUM] When this unit makes a Melee attack, during the Form Attack Pool step, it may choose one of its Attack Pools that contains a Melee weapon. If it does, reduce the Pierce X value of this Attack Pool by 1. The defender cannot use the Immune: Melee Pierce, Immune: Pierce, and/or Impervious keywords against this Attack Pool.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Tant qu'une unité dotée de CE mot-clé effectue une attaque au corps-à-corps, pendant l'étape « Choisir les armes et rassembler les dés », elle peut réduire de 1 la valeur de Perforant X d'une arme de la réserve d'attaque. <br>Dans ce cas, le défenseur ne peut pas utiliser les mots-clés Immunité : perforant au corps-à-corps, Immunité : perforant et Insensible au cours de cette attaque.
+ </details>`,
+    
 "SHIEN MASTERY - MAITRISE DU SHIEN": "Lorsqu'une unité dotée de CE mot-clé utilise le mot-clé Déflexion, l'attaquant subit 1 blessure pour chaque résultat [D_SURGE] du jet de défense à la place de toute autre blessure que le mot-clé Déflexion aurait dû provoquer. <br>De plus, quand une unité dotée de CE mot-clé est l'unité en défense d'une attaque à distance, si elle ne subit pas de blessures lors de cette attaque, elle ne gagne pas de [SUPPRESSION] pendant l'étape « Attribuer un [SUPPRESSION] au défenseur » de cette attaque.", 
 
 "SORESU MASTERY - MAITRISE DU SORESU": "Lorsqu'une unité dotée de CE mot-clé défend contre une attaque à distance, elle peut relancer tous ses dés de défense au cours de l'étape « Relancer les dés de défense ». <br>De plus, lorsqu'une unité dotée de CE mot-clé utilise le mot-clé Gardien X, elle peut dépenser un [DODGE] avant de convertir les résultats [D_SURGE]. Dans ce cas, elle relance tous ses dés de défense avant de convertir les résultats [D_SURGE]. <br>Chaque dé ne peut pas être relancé plus d'une fois grâce à Maîtrise du Soresu.",
@@ -211,7 +267,10 @@ window.MOTS_CLES = {
     
 "MERCENERY : FACTION - MERCENAIRE : FACTION": "Une unité dotée de CE mot-clé est une unité de mercenaire. La ou les factions spécifiées par CE mot-clé peuvent inclure cette unité dans une armée en tant qu'unité de mercenaire.", 
 
-"TAKE COVER X - METTRE A COUVERT X": "En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir jusqu'à X unités alliées à [RANGE 2]. Chaque unité choisie gagne un [DODGE].", 
+"TAKE COVER X - METTRE A COUVERT X": `[ERRATUM] As a Card action or a Free Card action, this unit chooses up to X allied units within [RANGE 2]. Each chosen unit gains 1 [DODGE].
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir jusqu'à X unités alliées à [RANGE 2]. Chaque unité choisie gagne un [DODGE].
+ </details>`,
 
 "SECRET MISSION - MISSION SECRETE": "Au début de chaque Phase de Commandement, si une unité dotée de CE mot-clé se trouve intégralement en territoire ennemi, elle gagne un pion Mission secrète. <br>Une unité ne peut gagner qu'un seul pion Mission secrète lors de la partie. <br>Au moment de marquer des PV, si un joueur contrôle une ou plusieurs unités ayant un pion Mission secrète et que ces unités se trouvent intégralement en territoire ennemi, ce joueur peut décider de retirer ces pions Mission secrète. <br>Il marque 1 PV pour chaque pion Mission secrète ainsi retiré.", 
 
@@ -223,7 +282,10 @@ window.MOTS_CLES = {
 
 "WE FIGHT FOR OUR FAMILY - NOUS NOUS BATTONS POUR NOTRE FAMILLE": "Lorsqu’une unité alliée dotée de CE mot-clé effectue une action Attaquer, après que l’effet a été résolu, choisissez une autre unité alliée dotée de CE mot-clé à [RANGE 2],si possible. L’unité choisie gagne 1 [DODGE].",
     
-"SPOTTER X - OBSERVATEUR X": "En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir jusqu'à X unités alliées se trouvant à [RANGE 2]. Chaque unité choisie gagne un [AIM].", 
+"SPOTTER X - OBSERVATEUR X": ` [ERRATUM] As a Card action or a Free Card action, this unit chooses up to X allied units within [RANGE 2]. Each chosen unit gains 1 [AIM].
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> En tant qu'action de carte, une unité dotée de CE mot-clé peut choisir jusqu'à X unités alliées se trouvant à [RANGE 2]. Chaque unité choisie gagne un [AIM].
+ </details>`,
  
 "WE'RE NOT REGS - ON EST PAS DES REGS": "Une unité dotée de CE mot-clé ne peut pas dépenser de PIONS VERTS sur d'autres unités de soldats clones, et les autres unités de soldats clones ne peuvent pas dépenser les PIONS VERTS de cette unité. <br><br>De plus, cette unité ne peut pas se faire prêter main-forte.",
 
@@ -263,12 +325,18 @@ window.MOTS_CLES = {
 
 "DISENGAGE - RETRAIT": "Tant qu'une unité de soldats dotée de CE mot-clé est engagée avec une seule unité ennemie, elle peut effectuer des déplacements normalement.", 
 
-"FLEXIBLE RESPONSE X - RIPOSTE GRADUEE X": "Pendant la création d'armée, une unité dotée de CE mot-clé doit s'équiper de X [ARME_LOURDE].", 
+"FLEXIBLE RESPONSE X - RIPOSTE GRADUEE X": ` [ERRATUM] During Army Building, this unit must equip X or more [ARME-LOURDE] upgrades.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Pendant la création d'armée, une unité dotée de CE mot-clé doit s'équiper de X [ARME_LOURDE]. 
+ </details>`,
 
 "UNHINDERED - SANS ENTRAVE": "Lorsqu'une unité dotée de CE mot-clé effectue un déplacement, elle ne réduit pas sa vitesse maximale pour entrer dans un terrain difficile, en sortir ou le traverser.", 
 
-"JUMP X - SAUT X": "Une unité dotée de CE mot-clé peut effectuer l'action de carte Saut X à tout moment auquel elle peut effectuer une action Se déplacer. <br>L'unité effectue une action Se déplacer normalement et peut ignorer le terrain ou mettre fin à ce déplacement sur un terrain de hauteur X ou moins. <br>Tant qu'elle effectue un déplacement avec l'action accordée par Saut X, une unité ignore les effets des terrains difficiles et des autres figurines d'une hauteur inférieure ou égale à X. <br>Lorsqu'elle effectue un déplacement avec l'action Saut X, une unité peut placer le gabarit de déplacement à cheval sur un terrain infranchissable mais ne peut pas terminer son déplacement sur ce terrain infranchissable. <br>Lorsqu'une unité effectue l'action Saut X, mesurez la hauteur à partir de la position de départ de l'unité.", 
-
+"JUMP X - SAUT X": `[ERRATUM] As a Card action or a Free Card action, this unit may Jump. When it does, this unit makes a Move action with the following special rules: • This unit may ignore the effects of difficult terrain. • This unit may ignore terrain with height X or lower relative to this unit’s starting position. • This unit may end its movement on top of terrain with height X or lower relative to this unit’s starting position. • This unit may move through impassable terrain but may not end its movement overlapping impassable terrain.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Une unité dotée de CE mot-clé peut effectuer l'action de carte Saut X à tout moment auquel elle peut effectuer une action Se déplacer. <br>L'unité effectue une action Se déplacer normalement et peut ignorer le terrain ou mettre fin à ce déplacement sur un terrain de hauteur X ou moins. <br>Tant qu'elle effectue un déplacement avec l'action accordée par Saut X, une unité ignore les effets des terrains difficiles et des autres figurines d'une hauteur inférieure ou égale à X. <br>Lorsqu'elle effectue un déplacement avec l'action Saut X, une unité peut placer le gabarit de déplacement à cheval sur un terrain infranchissable mais ne peut pas terminer son déplacement sur ce terrain infranchissable. <br>Lorsqu'une unité effectue l'action Saut X, mesurez la hauteur à partir de la position de départ de l'unité.
+</details>`,
+    
 "SENTINEL - SENTINELLE": "Une unité dotée de CE mot-clé peut dépenser un pion [STANDBY] après qu'une unité ennemie a effectué une attaque, un déplacement ou une action à [RANGE 3] plutôt qu'à [RANGE 2].",
 
 "SPECIAL ISSUE : BATTLE FORCE - SPECIFICITE : FORCE ARMEE": "Une unité dotée de CE mot-clé ne peut être incluse que dans une armée utilisant la force armée spécifiée.", 
@@ -277,7 +345,10 @@ window.MOTS_CLES = {
 
 "STATIONARY - STATIONNAIRE": "Une unité dotée de CE mot-clé ne peut pas effectuer de déplacements, sauf des pivots.", 
 
-"STRATEGIZE X - STRATEGE X": "Lorsqu'une unité utilise l'action Stratège X, elle gagne un [SUPPRESSION], puis elle choisit X unités alliées à [RANGE 2]. Chaque unité choisie gagne un [AIM] et un [DODGE].", 
+"STRATEGIZE X - STRATEGE X": `[ERRATUM] As a Card action or a Free Card action, this unit gains 1 [SUPPRESSION]. Then this unit chooses up to X allied units within [RANGE 2]. Each chosen unit gains 1 [AIM] and 1 [DODGE].
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Lorsqu'une unité utilise l'action Stratège X, elle gagne un [SUPPRESSION], puis elle choisit X unités alliées à [RANGE 2]. Chaque unité choisie gagne un [AIM] et un [DODGE].
+ </details>`,
 
 "OVERRIDE - SURCHARGE": "Lorsqu’une unité alliée ayant le mot-clé IA débute son activation à [RANGE 3] d’au moins 1 unité alliée dotée de CE mot-clé, choisissez 1 de ces unités ayant Surcharge qui n’est pas paniquée.<br>L’unité choisie peut gagner 1 [SUPPRESSION]. <br>Dans ce cas, l’unité qui s’active ignore le mot-clé IA pendant son activation.", 
 
@@ -313,11 +384,20 @@ window.MOTS_CLES = {
 
 "CLIMBING VEHICLE - VEHICULE GRIMPANT": "Une unité dotée de CE mot-clé est considérée comme une unité de soldats lorsqu'elle grimpe.", 
 
-"QUICK THINKING - VIVACITE D'ESPRIT": "Lorsqu'une unité effectue l'action de carte Vivacité d'esprit, elle gagne 1 [AIM] et 1 [DODGE].", 
+"QUICK THINKING - VIVACITE D'ESPRIT": ` [ERRATUM] As a Card action or a Free Card action, this unit gains 1 [AIM] and 1 [DODGE].
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Lorsqu'une unité effectue l'action de carte Vivacité d'esprit, elle gagne 1 [AIM] et 1 [DODGE].
+ </details>`,
 
-"ANTI-MATERIEL X": "Lorsqu'une unité défend contre une attaque dont la réserve d'attaque est dotée de CE mot-clé, si l'unité en défense est une unité de Véhicule, améliorez X des dés d'attaque de cette arme", 
+"ANTI-MATERIEL X": `[ERRATUM] When this keyword is in an Attack Pool, if the unit defending from that Attack Pool is a Vehicle unit, upgrade X attack dice in the Attack Pool.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Lorsqu'une unité défend contre une attaque dont la réserve d'attaque est dotée de CE mot-clé, si l'unité en défense est une unité de Véhicule, améliorez X des dés d'attaque de cette arme.
+ </details>`,
 
-"ANTI-PERSONNEL X": "Lorsqu'une unité défend contre une attaque dont la réserve d'attaque est dotée de CE mot-clé, si l'unité en défense est une unité de soldats, améliorez X des dés d'attaque de cette arme.", 
+"ANTI-PERSONNEL X": `When this keyword is in an Attack Pool, if the unit defending from that Attack Pool is a Trooper unit, upgrade X attack dice in the Attack Pool.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Lorsqu'une unité défend contre une attaque dont la réserve d'attaque est dotée de CE mot-clé, si l'unité en défense est une unité de soldats, améliorez X des dés d'attaque de cette arme.
+ </details>`,
 
 "AREA WEAPON - ARME A EFFET DE ZONE": "Une arme affichant une icône de [RANGE 1] jaune est une arme à effet de zone. <br>Lorsque vous utilisez une arme à effet de zone, effectuez une attaque distincte contre chaque unité, alliée et ennemie, qui se trouve en LdV et à la portée indiquée par le chiffre figurant sur l'icône de portée, même si cette unité est engagée. <br>Les attaques effectuées par des armes à effet de zone sont toujours des attaques à distance. <br>Les armes à effet de zone ne peuvent jamais être incluses dans une réserve d'attaque constituée par une unité et doivent toujours être la seule arme d'une réserve d'attaque.", 
 
@@ -327,7 +407,10 @@ window.MOTS_CLES = {
     
 "RAM X - BELIER X": "Tant qu'une unité effectue une attaque en utilisant une réserve d'attaque qui contient une arme dotée de CE mot-clé, pendant l'étape « Modifier les dés d'attaque », elle peut changer X résultats en résultats [CRIT] si elle remplit l'une ou l'autre des conditions suivantes : <br>• Le Chef de l'unité a un socle avec encoches et l'unité a effectué au moins un déplacement normal complet à sa vitesse maximale pendant la même activation qu'une attaque utilisant Bélier X. <br>• Le Chef de l'unité a un petit socle et l'unité a effectué au moins un déplacement pendant la même activation qu'une attaque utilisant Bélier X.",
 
-"OVERRUN X - BORDEE X": "Une unité affichant une icône de portée [00] est une arme de bordée et ne peut être utilisée que lors d'une attaque de bordée. Les attaques de bordée ne sont ni des attaques à distance ni des attaques au corps-à-corps. Une unité peut effectuer X attaques de bordée pendant son activation. Une unité possédant une arme de bordée peut effectuer une attaque de bordée après avoir effectué un déplacement normal durant lequel le gabarit de déplacement ou le socle d'au moins une de ses figurines a chevauché le socle d'une figurine ennemie. Après avoir terminé le déplacement, l'unité possédant l'arme de bordée effectue une attaque contre l'unité à travers laquelle elle s'est déplacée, en ignorant la portée pour cette attaque. Elle ne peut constituer qu'une seule réserve d'attaque lorsqu'elle effectue cette attaque et seules des armes dotées du mot-clé Bordée X peuvent être ajoutées à cette réserve d'attaque. L'arme de bordée n'est ajoutée qu'une seule fois à la réserve d'attaque, même si l'unité contient plusieurs figurines. Si une unité peut effectuer plusieurs attaques de bordée pendant son activation, elle doit effectuer un déplacement distinct à travers une unité ennemie pour chaque attaque de bordée.", 
+"OVERRUN X - BORDEE X": `[ERRATUM] When this unit makes a Move action, if its Speed is greater than 1 and if it is not a Flying Vehicle, it may reduce its Speed by 1 for that Move action. <br><br>If it does, after the movement is resolved, choose an enemy non-Flying Vehicle unit within [HALF RANGE] and within a vertical distance equal to the height of the moving unit’s Silhouette. <br><br>Then this unit makes an attack against the chosen unit. <br><br>During the attack, this unit may only add 1 weapon to the attack pool and that weapon must have the Overrun X keyword. <br><br>When this unit ends its Cruising Move, if it has a weapon with the Overrun X keyword and if it is a Flying Vehicle, choose an enemy non-Flying Vehicle unit within [HALF RANGE] of it. <br><br>This unit makes an attack against the chosen unit. <br><br>During this attack, this unit may only add 1 weapon to the Attack Pool and that weapon must have the Overrun X keyword. <br><br>A unit may use the Overrun X keyword a maximum of X times during its Activation, and only once per Move action.
+<details class="spoiler-regle">
+ <summary>Voir l'ancienne règle</summary> Une unité affichant une icône de portée [00] est une arme de bordée et ne peut être utilisée que lors d'une attaque de bordée. Les attaques de bordée ne sont ni des attaques à distance ni des attaques au corps-à-corps. Une unité peut effectuer X attaques de bordée pendant son activation. Une unité possédant une arme de bordée peut effectuer une attaque de bordée après avoir effectué un déplacement normal durant lequel le gabarit de déplacement ou le socle d'au moins une de ses figurines a chevauché le socle d'une figurine ennemie. Après avoir terminé le déplacement, l'unité possédant l'arme de bordée effectue une attaque contre l'unité à travers laquelle elle s'est déplacée, en ignorant la portée pour cette attaque. Elle ne peut constituer qu'une seule réserve d'attaque lorsqu'elle effectue cette attaque et seules des armes dotées du mot-clé Bordée X peuvent être ajoutées à cette réserve d'attaque. L'arme de bordée n'est ajoutée qu'une seule fois à la réserve d'attaque, même si l'unité contient plusieurs figurines. Si une unité peut effectuer plusieurs attaques de bordée pendant son activation, elle doit effectuer un déplacement distinct à travers une unité ennemie pour chaque attaque de bordée.
+ </details>`,
 
 "TOW CABLE - CABLE DE REMORQUAGE": "Après qu'un véhicule a été blessé par une réserve d'attaque qui contient une arme dotée de CE mot-clé, le joueur qui a effectué l'attaque effectue un pivot avec le véhicule qui a été blessé, puis il gagne 1 pion Immobilisation.", 
 
